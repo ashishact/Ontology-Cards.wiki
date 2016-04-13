@@ -38,10 +38,10 @@ or
 The DBpedia ontology currently covers 685 classes and are described by 2,795 different properties. Ontology-Cards tries to access all these classes, their properties and instances with controlled natural language query. Its a faceted query builder; at each query stage it provides suggestions to refine the next terms of query until it reaches the final query string or it meets a deadend because of unavailable data.
 
 ## Libraries Used
-1. Durandaljs , Knockoutjs for front end
+1. Durandal js , Knockout js for front end
 2. Gridstack for card view
 3. Tripplestore js for storing RDF tripples in browser
-4. Jquery Lodash Jquery UI
+4. Jquery, Lodash, Jquery UI
 5. Compendium js for POS tagging
 6. Require js for script loading
 7. PouchDB for local database
@@ -62,6 +62,7 @@ This wiki is organised as following
     - Range
     - properties
     - Datatype
+    - Transitive Class Relation with rdfs:subClassOf
   - SPARQL query genaration from Context Stack
   - Mediawiki Entity Search
   - Caching

@@ -1,6 +1,10 @@
 Welcome to the Ontology-Cards wiki!
 ===================================
 
+This wiki has technical documentation. For user documentation visit [Ontology-Cards](https://github.com/ashishact/Ontology-Cards)
+
+**This wiki is a work in progress**
+
 ## Abstract
 A wealth of semantic linked data is available a RDF . DBpedia alone contains several billions of triples. 
 
@@ -162,13 +166,13 @@ This wiki is organised as following
 
           The DBpedia Ontology is a shallow, cross-domain ontology, which has been manually created based on the most commonly used infoboxes within Wikipedia. it uses the W3C Standard OWL (Web Ontology Language) for schema definition.
 
-          Not all data in DBpedia has a domain and range. All properties with prefix [http://dbpedia.org/property/](http://dbpedia.org/property/) donot have a domain or range. for example the property [http://dbpedia.org/property/birthDate](http://dbpedia.org/property/birthDate) only has a [rdfs:type](https://www.w3.org/1999/02/22-rdf-syntax-ns#type) and [rdfs:label](https://www.w3.org/2000/01/rdf-schema#label). While all properties defined with prefix [http://dbpedia.org/ontology/](http://dbpedia.org/ontology/).
+          Not all data in DBpedia has a domain and range. All properties with prefix [http://dbpedia.org/property/](http://dbpedia.org/property/) donot have a domain or range. for example the property [http://dbpedia.org/property/birthDate](http://dbpedia.org/property/birthDate) only has a [rdfs:type](https://www.w3.org/1999/02/22-rdf-syntax-ns#type) and [rdfs:label](https://www.w3.org/2000/01/rdf-schema#label). While all properties defined with prefix [http://dbpedia.org/ontology/](http://dbpedia.org/ontology/) has domain and range defined.
 
 
           Ontology-Cards exploits the DBpedia ontology's domain and range properties. When domain and range are not available it uses the SPARQL query to construct a temporary domain/range.
 
-          - SPARQL: SPARQL Protocol For RDF Query Language. SPARQL is a query language to access RDF data.
-          - RDF: Resource Description Framework. A information modeling format used to store linked data.
+          SPARQL: SPARQL Protocol For RDF Query Language. SPARQL is a query language to access RDF data.
+          RDF: Resource Description Framework. A information modeling format used to represent linked data.
 
 
   

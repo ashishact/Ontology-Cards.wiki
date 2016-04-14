@@ -152,10 +152,12 @@ This wiki is organised as following
       <a name="Transitive-Class-Relation"></a>
       - Transitive Class Relation with rdfs:subClassOf
           Ontology-Cards uses the rdfs:subClassOf property to make sense of hierarchy between class. An instance of Class Scientist is also an instance of class Person. And that is possible because the class Scientist is defined as a subClassOf class Person.
-
-            dbo:Scientist rdfs:subClassOf dbo:Person.
-            dbo:Person rdfs:subClassOf dbo:Agent.
-            dbo:Agent rdfs:subClassOf dbo:Thing.
+            
+            ```bash
+              dbo:Scientist rdfs:subClassOf dbo:Person.
+              dbo:Person rdfs:subClassOf dbo:Agent.
+              dbo:Agent rdfs:subClassOf dbo:Thing.
+            ```
 
             Hence all properties of dbo:Thing, dbo:Agent, dbo:Person applies to dbo:Scientist.
 

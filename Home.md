@@ -1,7 +1,7 @@
 Welcome to the Ontology-Cards wiki!
 ===================================
 
-This wiki has technical documentation. For user documentation visit [Ontology-Cards](https://github.com/ashishact/Ontology-Cards)
+This wiki has technical documentation. For user documentation visit [Ontology-Cards](https://github.com/ashishact/Ontology-Cards/blob/master/README.md)
 
 **This wiki is a work in progress**
 

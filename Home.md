@@ -4,6 +4,9 @@ Welcome to the Ontology-Cards wiki!
 This wiki has technical documentation. For user documentation visit [Ontology-Cards](https://github.com/ashishact/Ontology-Cards/blob/master/README.md)
 
 **This wiki is a work in progress**
+### Demo videos
+- [Class Search](https://www.youtube.com/watch?v=nhB9rJ1hFo0&list=PLq5JctMvBxongdOiFyXRARcB9iesiVsGm)
+- [Instance Search](https://www.youtube.com/watch?v=JXPvDilPoCI&index=2&list=PLq5JctMvBxongdOiFyXRARcB9iesiVsGm)
 
 ## Abstract
 A wealth of semantic linked data is available a RDF . DBpedia alone contains several billions of triples. 
